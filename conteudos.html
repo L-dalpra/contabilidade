@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conteúdos sobre contabilidade.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand">
+      <svg viewBox="0 0 24 24" width="34" height="34"><path d="M12 21s-6-5.5-6-10a6 6 0 0 1 12 0c0 4.5-6 10-6 10z"/></svg>
+      <div><h1>Contabilidade</h1></div>
+    </div>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Início</a></li><li><a href="sobre.html">Sobre</a></li>
+        <li><a href="conteudos.html">Conteúdos</a></li><li><a href="contato.html" class="btn-ghost">Contato</a></li>
+      </ul>
+    </nav>
+    <button id="darkToggle" class="dark-toggle" aria-label="Alternar modo escuro">🌙</button>
+  </div>
+</header>
+
+<section class="receitas-section">
+  <div class="receitas-grid">
+  <a href="conteudo1.html" class="receita-card slide-up">
+    <h3>O que é Contabilidade e para que serve</h3>
+  </a>
+
+  <a href="conteudo2.html" class="receita-card slide-up">
+    <h3>Patrimônio na Contabilidade</h3>
+  </a>
+</div>
+</section>
+
+<script>
+  const toggle = document.getElementById('darkToggle');
+  if(localStorage.getItem('darkMode') === 'true'){ document.documentElement.classList.add('dark'); }
+  toggle.addEventListener('click', () => {
+    document.documentElement.classList.toggle('dark');
+    localStorage.setItem('darkMode', document.documentElement.classList.contains('dark'));
+  });
+</script>
+</body>
+
+</html>
